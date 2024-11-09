@@ -1,0 +1,3 @@
+* Sengetøy
+* aux-kabel
+* håndklær
