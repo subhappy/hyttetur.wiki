@@ -1,0 +1,1 @@
+* steketermometer probe til ovnen
